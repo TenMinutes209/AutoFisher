@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoFishing</string>
+    <string name="accessibility_description">AutoFishing 使用无障碍手势服务在游戏界面执行正常屏幕点击（抛竿、拉钩、拉鱼、关闭结算）。不会读取聊天内容或修改游戏数据。</string>
+    <string name="accessibility_summary">自动钓鱼点击手势服务</string>
+</resources>

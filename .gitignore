@@ -1,0 +1,32 @@
+# Gradle / Android build
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+.kotlin/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Local-only assets / data (not part of the public repo)
+dist/
+docs/
+out/
+tools/
+app/src/main/assets/templates/
+*.mp4
+*.png
+*.jpg
+*.jpeg
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
